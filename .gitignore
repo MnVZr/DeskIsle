@@ -1,0 +1,9 @@
+/DeskIsle.exe
+/Test.exe
+*.pdb
+*.user
+.vs/
+*.test/
+*.png
+*.xml
+*.log
